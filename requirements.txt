@@ -1,0 +1,10 @@
+av>=16
+beautifulsoup4>=4.12
+chardet>=5
+openpyxl>=3.1
+Pillow>=11
+pypdf>=6
+python-docx>=1.1
+python-pptx>=1.0
+striprtf>=0.0.29
+tqdm>=4.66
